@@ -1,0 +1,5 @@
+T01 — Normal input
+Generated 24 additional readings; wrote 184 total rows to /mnt/data/SWYNEX-Generate-simulated-readings/output/simulated_readings.csv
+Missing-value rows flagged: 0
+
+Assertions: exit_code_zero=True; rows_184=True; timestamps_present=True; no_missing_flags=True.

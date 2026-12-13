@@ -1,0 +1,3 @@
+T02 — Missing measurement
+Input: first supplied practice row with voltage deliberately set to null for this test only.
+Observed: Rejected with ValueError: watts must be non-negative.

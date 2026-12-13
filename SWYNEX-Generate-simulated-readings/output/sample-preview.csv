@@ -1,0 +1,13 @@
+timestamp,sensor_id,watts,voltage,status,missing_fields,quality_flag,record_origin
+2026-01-01T08:00:00Z,SENSOR-001,368,9,open,,COMPLETE,supplied_input
+2026-01-01T09:00:00Z,SENSOR-002,141,11,pending,,COMPLETE,supplied_input
+2026-01-01T10:00:00Z,SENSOR-003,247,10,open,,COMPLETE,supplied_input
+2026-01-01T11:00:00Z,SENSOR-004,190,11,closed,,COMPLETE,supplied_input
+2026-01-01T12:00:00Z,SENSOR-005,435,7,pending,,COMPLETE,supplied_input
+2026-01-01T13:00:00Z,SENSOR-006,375,3,pending,,COMPLETE,supplied_input
+2026-01-01T14:00:00Z,SENSOR-007,220,7,open,,COMPLETE,supplied_input
+2026-01-01T15:00:00Z,SENSOR-008,438,3,pending,,COMPLETE,supplied_input
+2026-01-01T16:00:00Z,SENSOR-001,476,10,closed,,COMPLETE,supplied_input
+2026-01-01T17:00:00Z,SENSOR-002,215,9,closed,,COMPLETE,supplied_input
+2026-01-01T18:00:00Z,SENSOR-003,304,10,closed,,COMPLETE,supplied_input
+2026-01-01T19:00:00Z,SENSOR-004,101,11,pending,,COMPLETE,supplied_input

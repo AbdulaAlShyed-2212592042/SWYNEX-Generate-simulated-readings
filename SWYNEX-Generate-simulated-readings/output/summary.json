@@ -1,0 +1,14 @@
+{
+  "input_rows": 160,
+  "generated_rows": 24,
+  "output_rows": 184,
+  "unique_sensors": 8,
+  "input_missing_cells": 0,
+  "output_rows_flagged_missing": 0,
+  "timestamp_start": "2026-01-01T08:00:00Z",
+  "timestamp_end": "2026-01-08T23:00:00Z",
+  "watts_min": 20,
+  "watts_max": 497,
+  "watts_mean": 255.87,
+  "seed": 42
+}

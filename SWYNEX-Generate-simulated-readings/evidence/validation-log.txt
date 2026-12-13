@@ -1,0 +1,7 @@
+Validation evidence summary
+
+T01 Normal input: PASS — return_code=0; output_rows=184; timestamp_nulls=0; missing_flag_rows=0. Evidence: evidence/T01-normal-run.txt; output/simulated_readings.csv
+T02 Missing or empty input: PASS — missing_fields=voltage; quality_flag=MISSING; voltage_is_null=True. Evidence: evidence/T02-missing-value.txt
+T03 Constraint violation: PASS — Rejected with ValueError: watts must be non-negative. Evidence: evidence/T03-negative-watts.txt
+
+Additional empty-input check: PASS: empty input rejected with ValueError: Input contains no readings.

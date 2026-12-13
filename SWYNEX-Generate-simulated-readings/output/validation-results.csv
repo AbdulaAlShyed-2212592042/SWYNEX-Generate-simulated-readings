@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 supplied rows + 24 timestamped simulated rows; no missing flags in supplied complete dataset.,return_code=0; output_rows=184; timestamp_nulls=0; missing_flag_rows=0.,PASS,evidence/T01-normal-run.txt; output/simulated_readings.csv
+T02,Missing or empty input,A missing voltage remains blank; missing_fields lists voltage and quality_flag is MISSING (no imputation).,missing_fields=voltage; quality_flag=MISSING; voltage_is_null=True.,PASS,evidence/T02-missing-value.txt
+T03,Constraint violation,Reject a negative watts reading with a clear validation error.,Rejected with ValueError: watts must be non-negative.,PASS,evidence/T03-negative-watts.txt

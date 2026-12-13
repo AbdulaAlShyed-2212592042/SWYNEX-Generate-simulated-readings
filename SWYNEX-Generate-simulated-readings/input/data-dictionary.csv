@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+timestamp,2026-01-01T08:00:00Z,ISO date/time
+sensor_id,SENSOR-001,Synthetic identifier; preserve as text
+watts,368,Watts; fictional practice value
+voltage,9,Voltage; fictional practice value
+status,open,Status; fictional practice value

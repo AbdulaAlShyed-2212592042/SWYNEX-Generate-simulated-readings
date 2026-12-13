@@ -1,0 +1,1122 @@
+[
+  {
+    "timestamp": "2026-01-01T08:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 368,
+    "voltage": 9,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-01T09:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 141,
+    "voltage": 11,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-01T10:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 247,
+    "voltage": 10,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-01T11:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 190,
+    "voltage": 11,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-01T12:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 435,
+    "voltage": 7,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-01T13:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 375,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-01T14:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 220,
+    "voltage": 7,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-01T15:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 438,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-01T16:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 476,
+    "voltage": 10,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-01T17:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 215,
+    "voltage": 9,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-01T18:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 304,
+    "voltage": 10,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-01T19:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 101,
+    "voltage": 11,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-01T20:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 109,
+    "voltage": 9,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-01T21:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 79,
+    "voltage": 5,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-01T22:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 443,
+    "voltage": 11,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-01T23:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 385,
+    "voltage": 5,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 203,
+    "voltage": 10,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-02T01:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 210,
+    "voltage": 8,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T02:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 113,
+    "voltage": 5,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T03:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 491,
+    "voltage": 7,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T04:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 245,
+    "voltage": 3,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-02T05:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 426,
+    "voltage": 4,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-02T06:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 271,
+    "voltage": 8,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-02T07:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 465,
+    "voltage": 8,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T08:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 171,
+    "voltage": 9,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T09:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 21,
+    "voltage": 12,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-02T10:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 315,
+    "voltage": 4,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-02T11:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 276,
+    "voltage": 5,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T12:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 472,
+    "voltage": 4,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T13:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 84,
+    "voltage": 11,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-02T14:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 147,
+    "voltage": 9,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-02T15:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 170,
+    "voltage": 8,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T16:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 250,
+    "voltage": 11,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-02T17:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 274,
+    "voltage": 10,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T18:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 440,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-02T19:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 392,
+    "voltage": 6,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-02T20:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 352,
+    "voltage": 4,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T21:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 135,
+    "voltage": 6,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-02T22:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 474,
+    "voltage": 8,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-02T23:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 85,
+    "voltage": 12,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-03T00:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 363,
+    "voltage": 8,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-03T01:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 118,
+    "voltage": 7,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-03T02:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 422,
+    "voltage": 10,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-03T03:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 483,
+    "voltage": 11,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-03T04:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 274,
+    "voltage": 12,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-03T05:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 103,
+    "voltage": 5,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-03T06:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 334,
+    "voltage": 8,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-03T07:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 246,
+    "voltage": 6,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-03T08:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 116,
+    "voltage": 4,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-03T09:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 410,
+    "voltage": 7,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-03T10:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 293,
+    "voltage": 6,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-03T11:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 176,
+    "voltage": 12,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-03T12:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 56,
+    "voltage": 12,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-03T13:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 109,
+    "voltage": 10,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-03T14:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 153,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-03T15:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 299,
+    "voltage": 8,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-03T16:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 373,
+    "voltage": 5,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-03T17:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 131,
+    "voltage": 10,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-03T18:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 74,
+    "voltage": 8,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-03T19:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 420,
+    "voltage": 3,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-03T20:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 107,
+    "voltage": 4,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-03T21:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 471,
+    "voltage": 9,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-03T22:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 32,
+    "voltage": 7,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-03T23:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 208,
+    "voltage": 10,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-04T00:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 497,
+    "voltage": 10,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-04T01:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 403,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-04T02:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 268,
+    "voltage": 12,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-04T03:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 86,
+    "voltage": 11,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-04T04:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 74,
+    "voltage": 6,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-04T05:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 267,
+    "voltage": 8,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-04T06:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 203,
+    "voltage": 12,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-04T07:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 292,
+    "voltage": 11,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-04T08:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 467,
+    "voltage": 6,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-04T09:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 331,
+    "voltage": 7,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-04T10:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 236,
+    "voltage": 3,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-04T11:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 374,
+    "voltage": 5,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-04T12:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 437,
+    "voltage": 5,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-04T13:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 197,
+    "voltage": 10,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-04T14:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 31,
+    "voltage": 8,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-04T15:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 330,
+    "voltage": 11,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-04T16:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 83,
+    "voltage": 5,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-04T17:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 486,
+    "voltage": 10,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-04T18:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 162,
+    "voltage": 7,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-04T19:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 150,
+    "voltage": 12,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-04T20:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 77,
+    "voltage": 8,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-04T21:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 41,
+    "voltage": 5,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-04T22:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 86,
+    "voltage": 5,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-04T23:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 20,
+    "voltage": 5,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 184,
+    "voltage": 12,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-05T01:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 475,
+    "voltage": 11,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-05T02:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 323,
+    "voltage": 8,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-05T03:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 25,
+    "voltage": 6,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T04:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 89,
+    "voltage": 11,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T05:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 467,
+    "voltage": 10,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T06:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 280,
+    "voltage": 5,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-05T07:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 267,
+    "voltage": 4,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-05T08:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 149,
+    "voltage": 12,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-05T09:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 406,
+    "voltage": 12,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T10:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 91,
+    "voltage": 3,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-05T11:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 284,
+    "voltage": 8,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-05T12:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 210,
+    "voltage": 8,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-05T13:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 216,
+    "voltage": 7,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T14:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 244,
+    "voltage": 12,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-05T15:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 496,
+    "voltage": 11,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T16:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 137,
+    "voltage": 8,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T17:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 183,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T18:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 56,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T19:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 423,
+    "voltage": 5,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-05T20:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 166,
+    "voltage": 9,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-05T21:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 275,
+    "voltage": 4,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T22:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 228,
+    "voltage": 12,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-05T23:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 319,
+    "voltage": 7,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 302,
+    "voltage": 8,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-06T01:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 90,
+    "voltage": 10,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-06T02:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 362,
+    "voltage": 4,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T03:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 147,
+    "voltage": 6,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-06T04:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 453,
+    "voltage": 9,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T05:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 160,
+    "voltage": 9,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T06:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 100,
+    "voltage": 8,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-06T07:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 98,
+    "voltage": 4,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T08:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 338,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T09:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 438,
+    "voltage": 5,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T10:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 375,
+    "voltage": 11,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-06T11:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 323,
+    "voltage": 5,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T12:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 55,
+    "voltage": 5,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T13:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 209,
+    "voltage": 6,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T14:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 382,
+    "voltage": 11,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-06T15:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 171,
+    "voltage": 4,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T16:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 226,
+    "voltage": 11,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T17:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 385,
+    "voltage": 10,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-06T18:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 143,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T19:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 239,
+    "voltage": 5,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T20:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 69,
+    "voltage": 8,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T21:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 386,
+    "voltage": 3,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-06T22:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 146,
+    "voltage": 9,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-06T23:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 417,
+    "voltage": 9,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 446,
+    "voltage": 4,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-07T01:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 173,
+    "voltage": 10,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-07T02:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 163,
+    "voltage": 3,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-07T03:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 34,
+    "voltage": 11,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-07T04:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 69,
+    "voltage": 7,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-07T05:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 175,
+    "voltage": 11,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-07T06:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 464,
+    "voltage": 10,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-07T07:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 400,
+    "voltage": 4,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-07T08:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 53,
+    "voltage": 8,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-07T09:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 402,
+    "voltage": 10,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-07T10:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 40,
+    "voltage": 6,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-07T11:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 333,
+    "voltage": 5,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-07T12:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 192,
+    "voltage": 7,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-07T13:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 250,
+    "voltage": 6,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-07T14:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 252,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-07T15:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 357,
+    "voltage": 8,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-07T16:00:00Z",
+    "sensor_id": "SENSOR-001",
+    "watts": 441,
+    "voltage": 12,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-07T17:00:00Z",
+    "sensor_id": "SENSOR-002",
+    "watts": 195,
+    "voltage": 12,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-07T18:00:00Z",
+    "sensor_id": "SENSOR-003",
+    "watts": 272,
+    "voltage": 7,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-07T19:00:00Z",
+    "sensor_id": "SENSOR-004",
+    "watts": 483,
+    "voltage": 7,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-07T20:00:00Z",
+    "sensor_id": "SENSOR-005",
+    "watts": 368,
+    "voltage": 5,
+    "status": "open"
+  },
+  {
+    "timestamp": "2026-01-07T21:00:00Z",
+    "sensor_id": "SENSOR-006",
+    "watts": 457,
+    "voltage": 3,
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-01-07T22:00:00Z",
+    "sensor_id": "SENSOR-007",
+    "watts": 352,
+    "voltage": 4,
+    "status": "closed"
+  },
+  {
+    "timestamp": "2026-01-07T23:00:00Z",
+    "sensor_id": "SENSOR-008",
+    "watts": 353,
+    "voltage": 10,
+    "status": "pending"
+  }
+]

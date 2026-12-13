@@ -1,0 +1,2 @@
+Additional empty-input check
+PASS: empty input rejected with ValueError: Input contains no readings.
